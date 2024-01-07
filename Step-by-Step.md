@@ -3,7 +3,6 @@ To Install...
 ![image](https://github.com/id-rotatcepS/TF2Spectator/assets/66532903/cd7cc3f0-2166-4c2e-8489-670b7d4ab0a5)
 
 Download a release zip
-
 ![image](https://github.com/id-rotatcepS/TF2Spectator/assets/66532903/7fc8e7a1-a473-447f-8375-49dfcbbb470e)
 
 Unzip ...
