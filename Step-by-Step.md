@@ -18,7 +18,9 @@ It's not signed yet, so Windows will require you to click "more info" to run it.
 ![image](https://github.com/id-rotatcepS/TF2Spectator/assets/66532903/dcc1387c-3b4a-4861-8884-a6bad89eb8b6)
 ![image](https://github.com/id-rotatcepS/TF2Spectator/assets/66532903/d22c3a22-ca2f-40d2-bde3-ad00fedbd72a)
 
-Configure your **TF2 folder** (or better, tf2_bot_detector logs folder if you use it) 
+If it fails to launch, you probably don't have the required version of .NET installed.  Download and install it from microsoft: https://catalog.update.microsoft.com/Search.aspx?q=4073120
+
+When it's launched you need to configure your **TF2 folder** (or better, tf2_bot_detector logs folder if you use it) 
 
 Also configure your **channel user name**
 
