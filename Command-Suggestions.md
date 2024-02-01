@@ -2,6 +2,10 @@
 * cl_first_person_uses_world_model 1;tf_taunt_first_person 1;wait 20000;cl_first_person_uses_world_model 0;tf_taunt_first_person 0
 * turns on VR mode for a few minutes
 
+## map vote
+* next_map_vote {1|a:0|b:1|c:2|first:0|second:1|third:2|current:0|stay:0|zero:0|one:1|two:2}
+* End-of-Round vote for map choice 0, 1, or 2 (A, B, or C; first, second, or third)
+
 ## showPosition
 *	cl_showpos 1;wait 20000;cl_showpos 0
 *	turns on game position info for a few minutes
