@@ -4,9 +4,8 @@ Welcome to the TF2 Spectator wiki!
 This is just a little Windows program to link your streaming channel on Twitch with your Team Fortress 2 game so your chat's commands or Point Redemptions can run console commands in your TF2 game.
 
 # Installing
-currently it's just a zip of the release build folder.
-* Double-click the .exe
-* If that doesn't work, you probably just need .NET 4.7.2 https://catalog.update.microsoft.com/Search.aspx?q=4073120
+Run the setup.exe on the Releases page (I don't own a security signature, so Windows requires you to say "no really, I trust this install"...sorry).
+Each time you run it in the future it will check for published updates and offer to install them.
 
 # Setup
 
@@ -20,6 +19,8 @@ currently it's just a zip of the release build folder.
 * set anything for the Rcon password
 * set a number like 45000 for the Rcon port
 * click "Launch TF2"
+OR
+* go to TF2 in your steam library and edit "properties" and "Launch Options" and add the 5 settings mentioned in the app to your current launch options.  Make sure the password and port match the settings in the app, and update them if you change those settings.
 
 ## Twitch Setup
 * enter your username in the Twitch config and click "Link Twitch"
