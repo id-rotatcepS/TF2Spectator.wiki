@@ -1,23 +1,11 @@
 To Install...
-
-![image](https://github.com/id-rotatcepS/TF2Spectator/assets/66532903/cd7cc3f0-2166-4c2e-8489-670b7d4ab0a5)
-
-Download a release zip
-![image](https://github.com/id-rotatcepS/TF2Spectator/assets/66532903/7fc8e7a1-a473-447f-8375-49dfcbbb470e)
-
-Unzip ...
-![image](https://github.com/id-rotatcepS/TF2Spectator/assets/66532903/91e99cbe-acb1-402d-bfd0-895801215644)
-
-and try launching it. 
-
-![image](https://github.com/id-rotatcepS/TF2Spectator/assets/66532903/d3468cfb-c913-4932-a823-1e6052bd4f20)
+download and run setup.exe
+![image](https://github.com/id-rotatcepS/TF2Spectator/assets/66532903/9c330ec0-f0f4-46b6-862e-e2e2f4269f44)
 
 It's not signed yet, so Windows will require you to click "more info" to run it.
 
 ![image](https://github.com/id-rotatcepS/TF2Spectator/assets/66532903/dcc1387c-3b4a-4861-8884-a6bad89eb8b6)
 ![image](https://github.com/id-rotatcepS/TF2Spectator/assets/66532903/d22c3a22-ca2f-40d2-bde3-ad00fedbd72a)
-
-If it fails to launch, you probably don't have the required version of .NET installed.  Download and install it from microsoft: https://catalog.update.microsoft.com/Search.aspx?q=4073120
 
 When it's launched you need to configure your **TF2 folder** (or better, tf2_bot_detector logs folder if you use it) 
 
@@ -37,7 +25,7 @@ you can close that page and you'll see the auth token is filled in on the app.
 
 Click Launch TF2 (or better, launch from tf2_bot_detector if it's configured)
 
-With Twitch linked it'll work now with a default set of commands:
+With Twitch linked it'll work now with a default set of commands that includes:
 * !vrmode (runs "cl_first_person_uses_world_model 1;wait 20000;cl_first_person_uses_world_model 0")
 * !burninggibs (useless I think...runs "cl_burninggibs 1;wait 20000;cl_burninggibs 0")
 * !showposition (runs  cl_showpos 1;wait 20000;cl_showpos 0)
@@ -47,5 +35,5 @@ With Twitch linked it'll work now with a default set of commands:
 * !hiderate (runs "cl_showfps 0;wait 20000;cl_showfps 1")
 * !boring (runs "cl_hud_playerclass_use_playermodel 0;wait 20000;cl_hud_playerclass_use_playermodel 1"
 
-to use other commands you have to create a tab-separated-values file in the same folder as the .exe named TF2SpectatorCommands.tsv - see the other wiki page.
+to use other commands click "Edit Commands..." - see the other wiki page.
 
