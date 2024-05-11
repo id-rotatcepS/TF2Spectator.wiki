@@ -1,3 +1,10 @@
+Console Command references: 
+* [TF2 Wiki - useful console commands](https://wiki.teamfortress.com/wiki/List_of_useful_console_commands#cl_commands)
+* [Valve Wiki - console commands](https://developer.valvesoftware.com/wiki/List_of_Team_Fortress_2_console_commands_and_variables)
+* [Reddit - TF2 Script Help](https://www.reddit.com/r/tf2scripthelp/wiki/index/)
+
+# Some interesting TF2 Spectator commands
+
 ## VR mode
 * cl_first_person_uses_world_model 1;tf_taunt_first_person 1;wait 20000;cl_first_person_uses_world_model 0;tf_taunt_first_person 0
 * turns on VR mode for a few minutes
