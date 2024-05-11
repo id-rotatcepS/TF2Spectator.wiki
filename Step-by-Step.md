@@ -35,5 +35,4 @@ With Twitch linked it'll work now with a default set of commands that includes:
 * !hiderate (runs "cl_showfps 0;wait 20000;cl_showfps 1")
 * !boring (runs "cl_hud_playerclass_use_playermodel 0;wait 20000;cl_hud_playerclass_use_playermodel 1"
 
-to use other commands click "Edit Commands..." - see the other wiki page.
-
+to use other commands click "Edit Commands..." - see [[Command Suggestions]]
