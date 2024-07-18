@@ -15,7 +15,7 @@ Also configure your **channel user name**
 
 ![image](https://github.com/id-rotatcepS/TF2Spectator/assets/66532903/bdda6239-0cbb-4d94-8246-5cef22d9aafc)
 
-Click "Link Twitch"
+Then click "Link Twitch"
 
 Log in to Twitch on your browser and grant authorization to the app to Chat as you and get notified of your Channel Point Redemptions
 
