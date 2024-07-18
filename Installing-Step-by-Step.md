@@ -8,12 +8,14 @@ It's not signed yet, so Windows will require you to click "more info" to run it.
 ![image](https://github.com/id-rotatcepS/TF2Spectator/assets/66532903/dcc1387c-3b4a-4861-8884-a6bad89eb8b6)
 ![image](https://github.com/id-rotatcepS/TF2Spectator/assets/66532903/d22c3a22-ca2f-40d2-bde3-ad00fedbd72a)
 
-First you need to configure your **TF2 folder**  (check the Team Fortress 2 ⚙ > "properties" > "Installed Files" > "Browse..." to see the right place - copy that folder path to this configuration) 
+First you need to configure your **TF2 path**  (check the Team Fortress 2 ⚙ > "properties" ![image](https://github.com/user-attachments/assets/02c4303d-fc86-4f4d-8717-dc2ec9b07625) > "Installed Files" > "Browse..." to see the right place - copy that folder path to this configuration) 
+![image](https://github.com/user-attachments/assets/8f330834-b0e2-4d77-92e1-7636e119d01e)
+
 
 ### Configure Twitch
 Also configure your **channel user name**
 
-![image](https://github.com/id-rotatcepS/TF2Spectator/assets/66532903/bdda6239-0cbb-4d94-8246-5cef22d9aafc)
+![image](https://github.com/user-attachments/assets/4a3bbc99-2244-4289-a1c0-42e89d18e8ae)
 
 Then click "Link Twitch"
 
