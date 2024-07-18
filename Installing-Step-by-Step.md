@@ -1,4 +1,5 @@
-To Install...
+# To Install...
+### Setup
 download and run setup.exe
 ![image](https://github.com/id-rotatcepS/TF2Spectator/assets/66532903/9c330ec0-f0f4-46b6-862e-e2e2f4269f44)
 
@@ -7,8 +8,9 @@ It's not signed yet, so Windows will require you to click "more info" to run it.
 ![image](https://github.com/id-rotatcepS/TF2Spectator/assets/66532903/dcc1387c-3b4a-4861-8884-a6bad89eb8b6)
 ![image](https://github.com/id-rotatcepS/TF2Spectator/assets/66532903/d22c3a22-ca2f-40d2-bde3-ad00fedbd72a)
 
-When it's launched you need to configure your **TF2 folder** (or better, tf2_bot_detector logs folder if you use it) 
+First you need to configure your **TF2 folder**  (check the Team Fortress 2 ⚙ > "properties" > "Installed Files" > "Browse..." to see the right place - copy that folder path to this configuration) 
 
+### Configure Twitch
 Also configure your **channel user name**
 
 ![image](https://github.com/id-rotatcepS/TF2Spectator/assets/66532903/bdda6239-0cbb-4d94-8246-5cef22d9aafc)
@@ -23,8 +25,14 @@ if it worked you'll see
 ![image](https://github.com/id-rotatcepS/TF2Spectator/assets/66532903/d0c416d7-29c0-442d-baf7-9c61077abc0c)
 you can close that page and you'll see the auth token is filled in on the app.
 
-Click Launch TF2 (or better, launch from tf2_bot_detector if it's configured)
+### Launch TF2
+Since the 64 bit update, you have to manually configure your TF2 
+![image](https://github.com/user-attachments/assets/02c4303d-fc86-4f4d-8717-dc2ec9b07625)
+and add `-usercon` to your Launch Options.
 
+And the rest of the configuration for 64 bit update is placed in the config file "TF2SpectatorRCON" that you have to use by either typing `exec TF2SpectatorRCON` in the console after launching TF2, or adding that line to your autoexec.cfg
+
+### Commands
 With Twitch linked it'll work now with a default set of commands that includes:
 * !vrmode (runs "cl_first_person_uses_world_model 1;wait 20000;cl_first_person_uses_world_model 0")
 * !burninggibs (useless I think...runs "cl_burninggibs 1;wait 20000;cl_burninggibs 0")
