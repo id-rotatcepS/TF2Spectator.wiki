@@ -28,4 +28,6 @@ In Twitch Viewer Rewards add a Channel Points Custom Reward named exactly `TF2 N
 
 If you want to disable the (free) alias, just change the name so it doesn't start with "!" like `DISABLED!noir`
 
+If you want the Channel Points Custom Reward to have a emoji in it or you change the name a lot, use the "redeem id" instead (see home page README for instructions).
+
 
