@@ -32,6 +32,7 @@ OR
 * TF2 Spectator will read your chat, listen for your channel point redemptions, and chat responses to commands as you.
 
 ## Commands
+See [[Commands Step-by-Step]]
 * A default set of commands is configured, but you'll want to make your own.
 * each line of the command list sets up one command.
 1. the command name (and alternate name aliases)
