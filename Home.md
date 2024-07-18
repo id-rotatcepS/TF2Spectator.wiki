@@ -4,7 +4,7 @@ Welcome to the TF2 Spectator wiki!
 This is just a little Windows program to link your streaming channel on Twitch with your Team Fortress 2 game so your chat's commands or Point Redemptions can run console commands in your TF2 game.
 
 # Installing
-See [[Step by Step]].
+See [[Installing Step by Step]].
 
 Run the setup.exe on the Releases page (I don't own a security signature, so Windows requires you to say "no really, I trust this install"...sorry).
 Each time you start it in the future it will check for updates published here and offer to install them.
