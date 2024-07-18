@@ -35,14 +35,6 @@ and add `-usercon` to your Launch Options.
 And the rest of the configuration for 64 bit update is placed in the config file "TF2SpectatorRCON" that you have to use by either typing `exec TF2SpectatorRCON` in the console after launching TF2, or adding that line to your autoexec.cfg
 
 ### Commands
-With Twitch linked it'll work now with a default set of commands that includes:
-* !vrmode (runs "cl_first_person_uses_world_model 1;wait 20000;cl_first_person_uses_world_model 0")
-* !burninggibs (useless I think...runs "cl_burninggibs 1;wait 20000;cl_burninggibs 0")
-* !showposition (runs  cl_showpos 1;wait 20000;cl_showpos 0)
-* !crosshair (needs a filename like "!crosshair default"; runs "cl_crosshair_file {0};wait 20000;cl_crosshair_file \"\"")
-* !hitSound (runs "tf_dingalingaling_effect" and chats "Current hit sound is {1|0:0 (Default)|1:1 (Electro)|2:2 (Notes)|3:3 (Percussion)|4:4 (Retro)|5:5 (Space)|6:6 (Beepo)|7:7 (Vortex)|8:8 (Squasher)}"
-* !bigguns (runs "tf_use_min_viewmodels 0;wait 20000;tf_use_min_viewmodels 1")
-* !hiderate (runs "cl_showfps 0;wait 20000;cl_showfps 1")
-* !boring (runs "cl_hud_playerclass_use_playermodel 0;wait 20000;cl_hud_playerclass_use_playermodel 1"
+With Twitch linked it'll work now with a default set of commands
 
-to use other commands click "Edit Commands..." - see [[Command Suggestions]]
+to use other commands click "Edit TF2 Spectator Commands..." - see [[Commands Step by Step]] and [[Command Suggestions]]
