@@ -71,6 +71,7 @@ After the command runs, if this isn't empty, TF2 Spectator will say this text to
 For instance if you want to give names to the values in a variable `The current server has {tf_damage_disablespread|0:random damage spread enabled|1:random damage spread disabled}`
 
 
-### more stuff
+## more stuff
 * if you add e.g. `{random|one|two|three|et cetera|and so on}` in the command or post-command chat it will be replaced by a random one of the phrases listed.
 * simple math typed in chat like `2 * 8.6 + 5` will be answered in chat.
+* There is a configurable Bot Kicker included if Valve stops banning the bots again. It keeps a list of accounts marked as bots and automatically starts kicks on them.  It also tries to spot new duplicate-named bots.
