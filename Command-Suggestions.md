@@ -5,163 +5,78 @@ Console Command references:
 
 # Some interesting TF2 Spectator commands
 
-## VR mode
-* cl_first_person_uses_world_model 1;tf_taunt_first_person 1;wait 20000;cl_first_person_uses_world_model 0;tf_taunt_first_person 0
-* turns on VR mode for a few minutes
+Copy rows from here and paste into blank rows in the commands editor.  Use a `!name` (or add a `!alias` for the name) for chat commands or add a redeem that matches the name (or alias) for channel points.
+<!-- new entries copied/pasted from editor, add bars in front of each column , and \-escape bars that were in the pasted data -->
 
-## map vote
-* next_map_vote {1|a:0|b:1|c:2|first:0|second:1|third:2|current:0|stay:0|zero:0|one:1|two:2}
-* End-of-Round vote for map choice 0, 1, or 2 (A, B, or C; first, second, or third)
+These are some aliases to commands that are built in (hardcoded into TF2 Spectator because they require special processing):
+| name/alias | command | info
+|-|-|-
+| !class	| tf2 class selection	| (alias for built-in that translates words and numbers to specific class selections. kills me if that setting is turned on.)	 
+| !aimColor	| crosshair aim color...	| (alias for built-in that translates words to colors)	 
+| !bot	| kick a bot...	| (alias for Bot Kicker built-in that suggests a player name as a bot)	 
+| !bots	| list bots	| (alias for Bot Kicker built-in that lists players in game considered bots)	 
 
-## showPosition
-*	cl_showpos 1;wait 20000;cl_showpos 0
-*	turns on game position info for a few minutes
+## Major annoyances (in addition to the built-in `tf2 class selection`)
+| name/alias | command | help | chat response |
+|-|-|-|-|
+| Force Melee	| alias forcemelee "slot3;wait 10;forcemelee";forcemelee;wait 20000;alias forcemelee;slot1;	| Force slot 3 weapon for several minutes	| Melee Only!? Noooo!
+| tf2 die	| kill;wait 1000;kill;wait 1000;kill	| instant death in game	| Why, {0}? WHYYYYY?
+| tf2 explode	| explode;wait 1000;explode;wait 1000;explode	| explosive instant death in game	| Why, {0}? WHYYYYY?
+| RTD	| {random\|echo Explode!;explode\|echo Long Arms;viewmodel_fov 160;wait 20000;viewmodel_fov 54\|echo VR Mode;wait 1;cl_first_person_uses_world_model 1;tf_taunt_first_person 1;wait 20000;cl_first_person_uses_world_model 0;tf_taunt_first_person 0\|echo Big Guns;wait 1;tf_use_min_viewmodels 0;wait 20000;tf_use_min_viewmodels 1}	| Roll The Dice! will you get VR mode? Explode? Big Guns? ...	| {0} rolled {1}
+| taunt By Name | taunt_by_name {1} | If it's equipped (and you got the name right), then it happens! ("!tauntByName Taunt: The Schadenfreude")
 
-# crosshairs
-## crosshair aim reset
-*	voicemenu 0 1;cl_crosshair_file "";cl_crosshair_blue 200;cl_crosshair_green 200;cl_crosshair_red 200;cl_crosshair_scale 32;cl_crosshairalpha 200
-*	gives me normal crosshair settings.
+## Stacking display annoyances
+| name/alias | command | help | chat response |
+|-|-|-|-|
+| Black & White	| mat_color_projection 4;play ui/projector_movie.wav;wait 20000;mat_color_projection 0;play ui/projector_screen_up_long.wav	| Changes the game to Black & White for a few minutes	| a few minutes of TF2 in the 1950s - how do you tell what team they're on?
+| Pixelated	| mat_viewportscale 0.1;wait 20000;mat_viewportscale 1	| Changes the game to giant pixels for a few minutes	| a few minutes of TF2 in the 1980s
+| Dream Mode	| mat_bloom_scalefactor_scalar 50;wait 20000;mat_bloom_scalefactor_scalar 1	| Gives a lighting bloom effect like we're playing in a glowy dream	| a few minutes with everything looking kind of dreamy
+| show position | cl_showpos 1;wait 20000;cl_showpos 0 | turns on game position info for a few minutes | a few minutes with too much information
 
-## yes!
-*	voicemenu 0 6;cl_crosshair_file crosshair3;cl_crosshair_blue 0;cl_crosshair_green 255;cl_crosshair_red 0;cl_crosshair_scale 3000;wait 500;cl_crosshair_file "";cl_crosshair_blue 200;cl_crosshair_green 200;cl_crosshair_red 200;cl_crosshair_scale 32;cl_crosshairalpha 200
-*	visually notify me of a positive indication
-## no!
-*	voicemenu 0 7;cl_crosshair_file crosshair4;cl_crosshair_blue 0;cl_crosshair_green 0;cl_crosshair_red 255;cl_crosshair_scale 2000;wait 500;cl_crosshair_file "";cl_crosshair_blue 200;cl_crosshair_green 200;cl_crosshair_red 200;cl_crosshair_scale 32;cl_crosshairalpha 200
-*	visually notify me of a negative indication
+## mutually exclusive HUD annoyances
+| name/alias | command | help | chat response |
+|-|-|-|-|
+| VR mode	| cl_first_person_uses_world_model 1;tf_taunt_first_person 1;wait 20000;cl_first_person_uses_world_model 0;tf_taunt_first_person 0	| turns on VR mode for a few minutes	
+| Big Guns	| toggle tf_use_min_viewmodels;wait 20000;toggle tf_use_min_viewmodels	| toggles "min viewmodels" for a few minutes	| Guns are {tf_use_min_viewmodels\|1:small\|0:big} for a few minutes
+| Long Arms	| viewmodel_fov 160;wait 20000;viewmodel_fov 54	| giant "viewmodel FOV" for a few minutes	
+| No Guns	| toggle r_drawviewmodel;wait 20000;toggle r_drawviewmodel	| toggles "draw viewmodel" for a few minutes	| Guns are {r_drawviewmodel\|1:showing\|0:hidden} for a few minutes
 
-## scope in
-*	voicemenu 2 6;cl_crosshair_file crosshair3;cl_crosshair_blue 0;cl_crosshair_green 0;cl_crosshair_red 0;cl_crosshair_scale 3000;wait 20000;cl_crosshair_file "";cl_crosshair_blue 200;cl_crosshair_green 200;cl_crosshair_red 200;cl_crosshair_scale 32;cl_crosshairalpha 200
-*	make every class stare down the sniper scope for a few minutes.
+## mostly harmless
+| name/alias | command | help | chat response |
+|-|-|-|-|
+| vote next map...	| next_map_vote {1\|a:0\|b:1\|c:2\|first:0\|second:1\|third:2\|current:0\|stay:0\|zero:0\|one:1\|two:2}	| End-of-Round vote for map choice 0, 1, or 2 (A, B, or C; first, second, or third)	
+| !vote | vote next map... | (alias)
+| !voteA	| next_map_vote 0	| End-of-Round vote for the 1st map option (next_map_vote 0)	
+| !voteB	| next_map_vote 1	| End-of-Round vote for the 2nd map option (next_map_vote 1)	
+| !voteC	| next_map_vote 2	| End-of-Round vote for the 3rd map option (next_map_vote 2)	
+| HUD player model	| toggle cl_hud_playerclass_use_playermodel;wait 20000;toggle cl_hud_playerclass_use_playermodel	| toggles the 3d playermodel for a few minutes... kinda boring when off...like jpuck always has	| 3d player class model is {cl_hud_playerclass_use_playermodel\|1:on\|0:off} for a few minutes
+| !mapfps	| toggle cl_showfps;wait 20000;toggle cl_showfps	| toggles the display of game fps and map name for a few minutes	
+| Inspect Item	| +inspect;wait 60;-inspect	| inspect my held weapon or other player items	
+| !inspect	| Inspect Item	| (alias)	
+| tf2 party chat...	| say_party {0} in twitch says: '{1}'	| e.g. "!sayParty Hi" says Hi to my party in tf2 if !sayParty is an alias for this command	
+| !quack	| play ambient/bumper_car_quack{random\|1\|2\|3\|4\|5\|9\|11}.wav	| plays a duck journal sound effect	
+| !hitSound	| tf_dingalingaling_effect	| What hit sound is in use?	| Current hit sound is {1\|0:0 (Default)\|1:1 (Electro)\|2:2 (Notes)\|3:3 (Percussion)\|4:4 (Retro)\|5:5 (Space)\|6:6 (Beepo)\|7:7 (Vortex)\|8:8 (Squasher)}
 
-## cataracts
-*	voicemenu 2 5;cl_crosshair_file crosshair5;cl_crosshair_blue 255;cl_crosshair_green 255;cl_crosshair_red 255;cl_crosshair_scale 3000;wait 10000; cl_crosshair_file "";cl_crosshair_blue 200;cl_crosshair_green 200;cl_crosshair_red 200;cl_crosshair_scale 32;cl_crosshairalpha 200;
-*	simulation of when I turned 44
+## crosshair jokes (in addition to the built-in `crosshair aim color...`)
+| name/alias | command | help | chat response |
+|-|-|-|-|
+| crosshair aim...	| cl_crosshair_file {1\|1:crosshair1\|2:crosshair2\|3:crosshair3\|4:crosshair4\|5:crosshair5\|6:crosshair6\|7:crosshair7\|reset:""\|normal:""\|(.):default\|():default\|Stock:default\|PlusDot:crosshair1\|T:crosshair2\|TeeDot:crosshair2\|o:crosshair3\|Circle:crosshair3\|x:crosshair4\|Ex:crosshair4\|.:crosshair5\|Dot:crosshair5\|PlusOpen:crosshair6\|+:crosshair7\|Plus:crosshair7}	| needs one argument (like crosshair1, crosshair2 ...) - changes the crosshair to that file	
+| crosshair aim size...	| cl_crosshair_scale {1\|default:32\|normal:32\|giant:3000\|big:100}	| needs number argument - changes crosshair size from default scale size of 32	
+| crosshair aim reset	| voicemenu 0 1;cl_crosshair_file "";cl_crosshair_blue 200;cl_crosshair_green 200;cl_crosshair_red 200;cl_crosshair_scale 32;cl_crosshairalpha 200	| gives me normal crosshair settings.	
+| aim blue | cl_crosshair_blue 255;cl_crosshair_green 0;cl_crosshair_red 0 | make the crosshair blue
+| aim yellow | cl_crosshair_blue 0;cl_crosshair_green 255;cl_crosshair_red 255 | make the crosshair yellow
+| !aimBrrr	| cl_crosshair_file notafile;wait 20000;cl_crosshair_file ""	| aim go brrrrrrr (missing texture) for a few minutes	
+| scope in	| voicemenu 2 6;cl_crosshair_file crosshair3;cl_crosshair_blue 0;cl_crosshair_green 0;cl_crosshair_red 0;cl_crosshair_scale 3000;wait 20000;cl_crosshair_file "";cl_crosshair_blue 200;cl_crosshair_green 200;cl_crosshair_red 200;cl_crosshair_scale 32;cl_crosshairalpha 200	| make every class stare down the sniper scope for a few minutes.	
+| cataracts	| voicemenu 2 5;cl_crosshair_file crosshair5;cl_crosshair_blue 255;cl_crosshair_green 255;cl_crosshair_red 255;cl_crosshair_scale 3000;wait 10000; cl_crosshair_file "";cl_crosshair_blue 200;cl_crosshair_green 200;cl_crosshair_red 200;cl_crosshair_scale 32;cl_crosshairalpha 200;	| simulation of getting cataracts for a few minutes	
+| macular degeneration	| voicemenu 2 5;cl_crosshair_file crosshair5;cl_crosshair_blue 0;cl_crosshair_green 0;cl_crosshair_red 0;cl_crosshair_scale 100;cl_crosshairalpha 200;wait 1000;cl_crosshair_scale 200;wait 1000;cl_crosshair_scale 400;wait 1000;cl_crosshair_scale 800;wait 1000;cl_crosshair_scale 1600;wait 1000;cl_crosshair_scale 3200; wait 5000; cl_crosshair_file "";cl_crosshair_blue 200;cl_crosshair_green 200;cl_crosshair_red 200;cl_crosshair_scale 32;cl_crosshairalpha 200;	| simulation of macular degeneration over time	| My vision is slowly deteriorating in game. While there is no cure for macular degeneration, quitting smoking, or never starting, is an important way to prevent AMD.
 
-## macular degeneration
-*	voicemenu 2 5;cl_crosshair_file crosshair5;cl_crosshair_blue 0;cl_crosshair_green 0;cl_crosshair_red 0;cl_crosshair_scale 100;cl_crosshairalpha 200;wait 1000;cl_crosshair_scale 200;wait 1000;cl_crosshair_scale 400;wait 1000;cl_crosshair_scale 800;wait 1000;cl_crosshair_scale 1600;wait 1000;cl_crosshair_scale 3200; wait 5000; cl_crosshair_file "";cl_crosshair_blue 200;cl_crosshair_green 200;cl_crosshair_red 200;cl_crosshair_scale 32;cl_crosshairalpha 200;
-*	simulation of macular degeneration over time
-*	While there is no cure for macular degeneration, quitting smoking, or never starting, is an important way to prevent AMD.
-
-## crosshair aim
-*	cl_crosshair_file {1}
-*	needs one argument (like crosshair1, crosshair2 ...) - changes the crosshair to that file
-
-### aimPlusDot
-*	cl_crosshair_file crosshair1
-*	-!-
-### aimTeeDot
-*	cl_crosshair_file crosshair2
-*	-,-
-### aimCircle
-*	cl_crosshair_file crosshair3
-*	o - a little like the projectile open circle crosshair
-### aimEx
-*	cl_crosshair_file crosshair4
-*	x
-### aimDot
-*	cl_crosshair_file crosshair5
-*	.
-### aimPlusOpen
-*	cl_crosshair_file crosshair6
-*	-:-
-### aimPlus
-*	cl_crosshair_file crosshair7
-*	+ - a little like the melee wide cross crosshair 
-### aimStock
-*	cl_crosshair_file default
-*	(.) - like the weapon-spread crosshair
-### aimBrrr
-*	cl_crosshair_file notafile
-*	!%%!
-
-## crosshair aim size
-*	cl_crosshair_scale {1}
-*	needs number argument - changes crosshair size from default scale size of 32
-
-## crosshair color
-### crosshair aim red
-*	cl_crosshair_red {1}
-*	set the crosshair red
-*	aim color is now using {cl_crosshair_red} Red, {cl_crosshair_green} Green, and {cl_crosshair_blue} Blue
-### crosshair aim green
-*	cl_crosshair_green {1}
-*	set the crosshair green
-*	aim color is now using {cl_crosshair_red} Red, {cl_crosshair_green} Green, and {cl_crosshair_blue} Blue
-### crosshair aim blue
-*	cl_crosshair_blue {1}
-*	set the crosshair blue
-*	aim color is now using {cl_crosshair_red} Red, {cl_crosshair_green} Green, and {cl_crosshair_blue} Blue
-### aim Blue
-*	cl_crosshair_blue 255;cl_crosshair_green 0;cl_crosshair_red 0
-*	make the crosshair blue
-*	aim color is now using {cl_crosshair_red} Red, {cl_crosshair_green} Green, and {cl_crosshair_blue} Blue
-### aim Yellow
-*	cl_crosshair_blue 0;cl_crosshair_green 255;cl_crosshair_red 255
-*	make the crosshair yellow
-*	aim color is now using {cl_crosshair_red} Red, {cl_crosshair_green} Green, and {cl_crosshair_blue} Blue
-
-## FOV?
-what's the actual default?
-* viewmodel_fov {1};wait 20000;viewmodel_fov 85
-* fov_desired {1};wait 20000;fov_desired 90
-
-## hit sounds
-* hitDefault: tf_dingalingaling_effect "0"
-* hitElectro
-* hitNotes
-* hitPercussion
-* hitRetro
-* hitSpace
-* hitBeepo
-* hitVortex
-* hitSquasher
-* killDefault:	tf_dingalingaling_last_effect "0"
-
-...
-
-* tf_dingalingaling_effect
-*	What hit sound is in use?
-*	Current hit sound is {1|0:0 (Default)|1:1 (Electro)|2:2 (Notes)|3:3 (Percussion)|4:4 (Retro)|5:5 (Space)|6:6 (Beepo)|7:7 (Vortex)|8:8 (Squasher)}
-
-## users
-*	users
-*	list users on server
-*	{1}
-
-## taunt By Name
-*	taunt_by_name {1}
-*	If it's equipped (and you got the name right), then it happens! ("!tauntByName Taunt: The Schadenfreude")
-
-## death
-* kill
-*	instant death in game
-
-...
-
-* explode;wait 1500;explode
-*	explosive instant death in game
-
-## Big Guns
-*	tf_use_min_viewmodels 0;wait 20000;tf_use_min_viewmodels 1
-*	turns off "min viewmodels" for a few minutes
-
-## HIDERATE!
-*	cl_showfps 0;wait 20000;cl_showfps 1
-*	turns off the game fps display for a few minutes
-
-## boring HUD
-*	cl_hud_playerclass_use_playermodel 0;wait 20000;cl_hud_playerclass_use_playermodel 1
-*	turns off the 3d playermodel for a few minutes... kinda boring...like jpuck always has on
-
-## Inspect Item
-*	+inspect;wait 60;-inspect
-*	inspect other player items or my held weapon
-
-## tf2 party chat...
-*	say_party {0} in twitch says: '{1}'
-*	e.g. "!sayParty Hi" says Hi to my party in tf2
 
 ## doesn't work?
+
+### users 
+* users
+* list users on server 
+* {1}
 
 ### stop Weather
 *	tf_particles_disable_weather 0;wait 20000;tf_particles_disable_weather 1
