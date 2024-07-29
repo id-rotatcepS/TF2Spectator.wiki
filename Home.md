@@ -23,7 +23,7 @@ _**the official TF2 Bot Detector doesn't work anymore since the 64 bit update, s
 * set a number like 45000 for the Rcon port
 * click "Launch TF2"
 OR
-* go to TF2 in your steam library and edit "properties" and "Launch Options" and add the 5 settings mentioned in the app to your current launch options.  Make sure the password and port match the settings in the app, and update them if you change those settings.
+* go to TF2 in your steam library and edit "properties" and "Launch Options" and add the settings mentioned in the app to your current launch options.  <s>Make sure the password and port match the settings in the app, and update them if you change those settings.</s>
 * since the 64 bit update, the "+" options don't seem to work.  So the latest TF2 Spectator puts those commands in a script that you have to run (either in the console or in your `autoexec.cfg`)
 
 ## Twitch Setup
@@ -71,3 +71,6 @@ After the command runs, if this isn't empty, TF2 Spectator will say this text to
 For instance if you want to give names to the values in a variable `The current server has {tf_damage_disablespread|0:random damage spread enabled|1:random damage spread disabled}`
 
 
+### more stuff
+* if you add e.g. `{random|one|two|three|et cetera|and so on}` in the command or post-command chat it will be replaced by a random one of the phrases listed.
+* simple math typed in chat like `2 * 8.6 + 5` will be answered in chat.
