@@ -22,7 +22,7 @@ These are some aliases to commands that are built in (hardcoded into TF2 Spectat
 | Force Melee	| alias forcemelee "slot3;wait 10;forcemelee";forcemelee;wait 20000;alias forcemelee;slot1;	| Force slot 3 weapon for several minutes	| Melee Only!? Noooo!
 | tf2 die	| kill;wait 1000;kill;wait 1000;kill	| instant death in game	| Why, {0}? WHYYYYY?
 | tf2 explode	| explode;wait 1000;explode;wait 1000;explode	| explosive instant death in game	| Why, {0}? WHYYYYY?
-| RTD	| {random\|echo Explode!;explode\|echo Long Arms;viewmodel_fov 160;wait 20000;viewmodel_fov 54\|echo VR Mode;wait 1;cl_first_person_uses_world_model 1;tf_taunt_first_person 1;wait 20000;cl_first_person_uses_world_model 0;tf_taunt_first_person 0\|echo Big Guns;wait 1;tf_use_min_viewmodels 0;wait 20000;tf_use_min_viewmodels 1}	| Roll The Dice! will you get VR mode? Explode? Big Guns? ...	| {0} rolled {1}
+| RTD	| {random\|echo Explode!;explode\|echo Long_Arms;viewmodel_fov 160;wait 20000;viewmodel_fov 54\|echo VR_Mode;wait 1;cl_first_person_uses_world_model 1;tf_taunt_first_person 1;wait 20000;cl_first_person_uses_world_model 0;tf_taunt_first_person 0\|echo Big _Guns;wait 1;tf_use_min_viewmodels 0;wait 20000;tf_use_min_viewmodels 1}	| Roll The Dice! will you get VR mode? Explode? Big Guns? ...	| {0} rolled {1}
 | taunt By Name | taunt_by_name {1} | If it's equipped (and you got the name right), then it happens! ("!tauntByName Taunt: The Schadenfreude")
 
 ## Stacking display annoyances
