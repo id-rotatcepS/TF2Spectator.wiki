@@ -60,6 +60,7 @@ These are some aliases to commands that are built in (hardcoded into TF2 Spectat
 ## crosshair jokes (in addition to the built-in `crosshair aim color...`)
 | name/alias | command | help | chat response |
 |-|-|-|-|
+| Rainbow	| alias rainbowAim "incrementvar cl_crosshair_red 50 255 2;incrementvar cl_crosshair_green 50 255 3;incrementvar cl_crosshair_blue 50 255 4;wait 10;rainbowAim";rainbowAim;wait 20000;alias rainbowAim;	| rainbow of crosshair colors for several minutes.	| Every crosshair of the rainbow!
 | crosshair aim...	| cl_crosshair_file {1\|1:crosshair1\|2:crosshair2\|3:crosshair3\|4:crosshair4\|5:crosshair5\|6:crosshair6\|7:crosshair7\|reset:""\|normal:""\|(.):default\|():default\|Stock:default\|PlusDot:crosshair1\|T:crosshair2\|TeeDot:crosshair2\|o:crosshair3\|Circle:crosshair3\|x:crosshair4\|Ex:crosshair4\|.:crosshair5\|Dot:crosshair5\|PlusOpen:crosshair6\|+:crosshair7\|Plus:crosshair7}	| needs one argument (like crosshair1, crosshair2 ...) - changes the crosshair to that file	
 | crosshair aim size...	| cl_crosshair_scale {1\|default:32\|normal:32\|giant:3000\|big:100}	| needs number argument - changes crosshair size from default scale size of 32	
 | crosshair aim reset	| voicemenu 0 1;cl_crosshair_file "";cl_crosshair_blue 200;cl_crosshair_green 200;cl_crosshair_red 200;cl_crosshair_scale 32;cl_crosshairalpha 200	| gives me normal crosshair settings.	
