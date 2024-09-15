@@ -24,6 +24,7 @@ These are some aliases to commands that are built in (hardcoded into TF2 Spectat
 | tf2 explode	| explode;wait 1000;explode;wait 1000;explode	| explosive instant death in game	| Why, {0}? WHYYYYY?
 | RTD	| {random\|echo Explode!;explode\|echo Long_Arms;viewmodel_fov 160;wait 20000;viewmodel_fov 54\|echo VR_Mode;wait 1;cl_first_person_uses_world_model 1;tf_taunt_first_person 1;wait 20000;cl_first_person_uses_world_model 0;tf_taunt_first_person 0\|echo Big _Guns;wait 1;tf_use_min_viewmodels 0;wait 20000;tf_use_min_viewmodels 1}	| Roll The Dice! will you get VR mode? Explode? Big Guns? ...	| {0} rolled {1}
 | taunt By Name | taunt_by_name {1} | If it's equipped (and you got the name right), then it happens! ("!tauntByName Taunt: The Schadenfreude")
+| Force Uber	| slot2;wait 200;+attack2;wait 32;-attack2	| Force Right Click with slot 2 weapon (activate Uber if medic is charged - detonate stickies, shield charge, cloak, etc. depending on class)	| 
 
 ## Stacking display annoyances
 | name/alias | command | help | chat response |
