@@ -24,10 +24,10 @@ Click the "+" to add a new command row - this will be to add "!noir" as a free a
 
 Close the Edit window to save it.
 
-In Twitch Viewer Rewards add a Channel Points Custom Reward named exactly `TF2 Noir Movie`
+In Twitch Viewer Rewards add a **Channel Points Custom Reward** named exactly `TF2 Noir Movie`
 
-If you want to disable the (free) alias, just change the name so it doesn't start with "!" like `DISABLED!noir`
+If you want to disable the (free) alias, just change the name so it doesn't start with "!" like `DISABLED!noir` - or you can of course delete it by pressing the Delete key while the row is selected.
 
-If you want the Channel Points Custom Reward to have a emoji in it or you change the name a lot, use the "redeem id" instead (see home page README for instructions).
+If you want the **Channel Points Custom Reward** to have a emoji in it or you change the name a lot, use the "redeem id" instead (the first time the named Reward redeem is used, an alias is automatically created using the "redeem id" - after that you can freely rename the reward and it will still work).
 
 
