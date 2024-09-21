@@ -23,16 +23,20 @@ These are some aliases to commands that are built in (hardcoded into TF2 Spectat
 | tf2 die	| kill;wait 1000;kill;wait 1000;kill	| instant death in game	| Why, {0}? WHYYYYY?
 | tf2 explode	| explode;wait 1000;explode;wait 1000;explode	| explosive instant death in game	| Why, {0}? WHYYYYY?
 | RTD	| {random\|echo Explode!;explode\|echo Long_Arms;viewmodel_fov 160;wait 20000;viewmodel_fov 54\|echo VR_Mode;wait 1;cl_first_person_uses_world_model 1;tf_taunt_first_person 1;wait 20000;cl_first_person_uses_world_model 0;tf_taunt_first_person 0\|echo Big _Guns;wait 1;tf_use_min_viewmodels 0;wait 20000;tf_use_min_viewmodels 1}	| Roll The Dice! will you get VR mode? Explode? Big Guns? ...	| {0} rolled {1}
-| taunt By Name | taunt_by_name {1} | If it's equipped (and you got the name right), then it happens! ("!tauntByName Taunt: The Schadenfreude")
-| Force Uber	| slot2;wait 200;+attack2;wait 32;-attack2	| Force Right Click with slot 2 weapon (activate Uber if medic is charged - detonate stickies, shield charge, cloak, etc. depending on class)	| 
+| taunt By Name | taunt_by_name {1} | If it's equipped (and you got the name right), then it happens! (e.g. "Taunt: The Schadenfreude")
+| Force Uber	| slot2;wait 200;+attack2;wait 32;-attack2	| Force Right Click with slot 2 weapon (activate Uber if medic is charged - Cleaner's Carbine crikey, detonate stickies, cloak/uncloak, etc. depending on class)	| 
 
 ## Stacking display annoyances
 | name/alias | command | help | chat response |
 |-|-|-|-|
 | Black & White	| mat_color_projection 4;play ui/projector_movie.wav;wait 20000;mat_color_projection 0;play ui/projector_screen_up_long.wav	| Changes the game to Black & White for a few minutes	| a few minutes of TF2 in the 1950s - how do you tell what team they're on?
+| Jarate | play vo/sniper_JarateToss01.mp3;mat_color_projection 1;wait 350;play weapons/jar_explode.wav;playgamesound Halloween.MerasmusCastJarateSpellRare;wait 20000;mat_color_projection 0 | Hits the streamer with a Jarate curse | 
 | Pixelated	| mat_viewportscale 0.1;wait 20000;mat_viewportscale 1	| Changes the game to giant pixels for a few minutes	| a few minutes of TF2 in the 1980s
 | Dream Mode	| mat_bloom_scalefactor_scalar 50;wait 20000;mat_bloom_scalefactor_scalar 1	| Gives a lighting bloom effect like we're playing in a glowy dream	| a few minutes with everything looking kind of dreamy
 | show position | cl_showpos 1;wait 20000;cl_showpos 0 | turns on game position info for a few minutes | a few minutes with too much information
+
+NOTE: Pixelated depends on your resolution - if you play with very high resolution try using "0.05" instead of "0.1"
+NOTE: Jarate and Black & White don't stack with each other.
 
 ## mutually exclusive HUD annoyances
 | name/alias | command | help | chat response |
