@@ -76,6 +76,11 @@ NOTE: Jarate and Black & White don't stack with each other.
 | cataracts	| voicemenu 2 5;cl_crosshair_file crosshair5;cl_crosshair_blue 255;cl_crosshair_green 255;cl_crosshair_red 255;cl_crosshair_scale 3000;wait 10000; cl_crosshair_file "";cl_crosshair_blue 200;cl_crosshair_green 200;cl_crosshair_red 200;cl_crosshair_scale 32;cl_crosshairalpha 200;	| simulation of getting cataracts for a few minutes	
 | macular degeneration	| voicemenu 2 5;cl_crosshair_file crosshair5;cl_crosshair_blue 0;cl_crosshair_green 0;cl_crosshair_red 0;cl_crosshair_scale 100;cl_crosshairalpha 200;wait 1000;cl_crosshair_scale 200;wait 1000;cl_crosshair_scale 400;wait 1000;cl_crosshair_scale 800;wait 1000;cl_crosshair_scale 1600;wait 1000;cl_crosshair_scale 3200; wait 5000; cl_crosshair_file "";cl_crosshair_blue 200;cl_crosshair_green 200;cl_crosshair_red 200;cl_crosshair_scale 32;cl_crosshairalpha 200;	| simulation of macular degeneration over time	| My vision is slowly deteriorating in game. While there is no cure for macular degeneration, quitting smoking, or never starting, is an important way to prevent AMD.
 
+## chat-only commands
+| name/alias | command | help | chat response |
+|-|-|-|-|
+| !8ball | echo n/a | Find out what the Magic 8 Ball thinks | The Magic 8 Ball responds: {random\|It is certain\|It is decidedly so\|Without a doubt\|Yes definitely\|You may rely on it\|As I see it, yes\|Most likely\|Outlook good\|Yes\|Signs point to yes\|Reply hazy, try again\|Ask again later\|Better not tell you now\|Cannot predict now\|Concentrate and ask again\|Don’t count on it\|My reply is no\|My sources say no\|Outlook not so good\|Very doubtful} |
+| !hug | echo {1} |   | {0} {random\|hugs\|shows some love to\|brings it in with} {1} |
 
 ## doesn't work?
 
