@@ -61,6 +61,7 @@ NOTE: Jarate and Black & White don't stack with each other.
 | tf2 party chat...	| say_party {0} in twitch says: '{1}'	| e.g. "!sayParty Hi" says Hi to my party in tf2 if !sayParty is an alias for this command	
 | !quack	| play ambient/bumper_car_quack{random\|1\|2\|3\|4\|5\|9\|11}.wav	| plays a duck journal sound effect	
 | !hitSound	| tf_dingalingaling_effect	| What hit sound is in use?	| Current hit sound is {1\|0:0 (Default)\|1:1 (Electro)\|2:2 (Notes)\|3:3 (Percussion)\|4:4 (Retro)\|5:5 (Space)\|6:6 (Beepo)\|7:7 (Vortex)\|8:8 (Squasher)}
+| Medic Radar	| hud_medicautocallers 1;Hud_MedicAutocallersThreshold 150; wait 200; Hud_MedicAutocallersThreshold 75	| Give medic a panic attack (show callouts on all teammates)
 
 ## crosshair jokes (in addition to the built-in `crosshair aim color...`)
 | name/alias | command | help | chat response |
